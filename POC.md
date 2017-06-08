@@ -1,3 +1,5 @@
+![experiment](https://github.com/sxjzc01/jin-zechen-webdev/blob/master/poc.png)
+
 Here is the link of my heroku api experiment: https://zechen-webdev.herokuapp.com/project/index.html.
 
 When entering this url. You can see a typing area and a search button.
