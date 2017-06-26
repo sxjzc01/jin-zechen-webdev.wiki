@@ -15,3 +15,31 @@ From the profile page, the users can also go to the friend list page, they can a
 
 From the profile page, the administrator can go to the admin page, from where they can edit other users or delete them.
 ![](https://github.com/sxjzc01/jin-zechen-webdev/blob/master/admin.png)
+
+
+
+
+
+The final version:
+
+Go to zechen-webdev.herokuapp.com and click project.
+
+The anonymous users can only stay at the home page, unless they login. In the home page, they can search movies by movies' name. But they can't see any detailed information.
+
+The users can login or register a new users to enter the profile page. From here they update their own information or unregister this user(be careful about this button).
+
+They can also go to different pages:
+
+1. Postings and favorite movies. They can create and modify their own website and postings here(This part is similar to the assignmetn). They can also see the detailed information about the movie they add to their favorite movies list.(You need to go to search movie page to add movies to your favorite movie list)
+
+2. Search movies. Users can search movies information in this page by using the movies' name. Then the users can add comments to the movies they search or add the movies to their favorite movies list.
+
+3. Friends: After viewing the comments that other users made to movies, the users may find other users who share the same interests. Therefore, they can follow those users by using their userId. After following a friend, the users can view their friends' postings and favorite movie lists, but they cannot modify this information.
+
+4. log out: log out and go back to the home page.
+
+5. update: Update the information.
+
+6. Unregister: delete this user(be careful about this button).
+
+7. admin: Only the users with admin roles can see this button. They can click this button and modify the registered users' information or promote them to be admin.
