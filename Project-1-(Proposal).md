@@ -32,3 +32,8 @@ Relations about domain objects:
 Movies are shown in different movies. Its actors also decide whether this movie is popular or not.
 Comments affect whether a user will watch the movie or not. The theater will provide the information about those comments. Their managers will arrange the schedule based on comments. Users are the customers of theaters.
 
+
+
+Final version: My website allows the registered users to search movies and add comments to different movies. They can also add movies to their favorite movie list. They can create their own posting(This part is similar to the assignment). The users can also add other users as their friends. They can see their friends postings and movie lists, but only the owners can modify their own postings. 
+The Admin users can do all the things listed above. Besides, they can also edit user information and promote other users to be admin user. 
+The anonymous user can only search movies.
