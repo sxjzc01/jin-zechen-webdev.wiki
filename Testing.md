@@ -24,7 +24,7 @@ The final version:
 
 Go to zechen-webdev.herokuapp.com and click project.
 
-The anonymous users can only stay at the home page, unless they login. In the home page, they can search movies by movies' name. But they can't see any detailed information.
+The anonymous users can stay at the home page or click the anonymous button to go to the search page, unless they login. In the search page, they can search movies by movies' name, but they can't see any detailed information.
 
 The users can login or register a new users to enter the profile page. From here they update their own information or unregister this user(be careful about this button).
 
