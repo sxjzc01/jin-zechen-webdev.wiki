@@ -34,7 +34,7 @@ They can also go to different pages:
 
 2. Search movies. Users can search movies information in this page by using the movies' name. Then the users can add comments to the movies they search or add the movies to their favorite movies list.
 
-3. Friends: After viewing the comments that other users made to movies, the users may find other users who share the same interests. Therefore, they can follow those users by using their userId. After following a friend, the users can view their friends' postings and favorite movie lists, but they cannot modify this information.
+3. Friends: After viewing the comments that other users made to movies, the users may find other users who share the same interests. Therefore, they can follow those users by using their userId. After following a friend, the users can view their friends' postings and favorite movie lists, but they cannot modify this information. (After following friends, you need to refresh the page manually. That is a bug that I didn't fix.)
 
 4. log out: log out and go back to the home page.
 
